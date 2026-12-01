@@ -10625,7 +10625,11 @@
       "timestamp": "1796052467.448849",
       "collectedAt": "2026-11-30T21:02:44.335Z",
       "messageText": "someone remixed TB’s moan into a revised version of “Jump Around” by House of Pain\n<https://www.youtube.com/watch?v=jAALrwKxTdc|youtube.com/watch?v=jAALrwKxTdc>",
-      "meta": null
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/b8c5c80a/img/favicon_32x32.png"
+      }
     },
     {
       "url": "https://www.instagram.com/reel/DgQwqmTzA49/?hvrq=emU2anB1azE3N3Mx",
@@ -10657,6 +10661,22 @@
         "description": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.",
         "favicon": "https://www.cnn.com/media/sites/cnn/favicon.ico",
         "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill"
+      }
+    },
+    {
+      "url": "https://music.apple.com/us/album/frostbidding-2026-remaster/6823405546",
+      "userId": "U04T8CDPR",
+      "userName": "jeffreyisham",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1796081316.364299",
+      "collectedAt": "2026-12-01T10:32:06.959Z",
+      "messageText": "Forgotten 90s banger. Just saw a new remaster is out. <https://music.apple.com/us/album/frostbidding-2026-remaster/6823405546|https://music.apple.com/us/album/frostbidding-2026-remaster/6823405546> ",
+      "meta": {
+        "title": "Frostbidding (2026 Remaster) by Fragile Porcelain Mice on Apple Music",
+        "description": "Album · 2026 · 10 Songs",
+        "favicon": "https://music.apple.com/assets/favicon/favicon-32.png",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/a9/0c/e8a90cc3-423b-b633-cd7e-53a243b317d6/artwork.jpg/1200x630wp-60.jpg"
       }
     }
   ]
