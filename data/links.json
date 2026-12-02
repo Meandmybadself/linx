@@ -7018,7 +7018,12 @@
       "timestamp": "1788281578.592629",
       "collectedAt": "2026-09-01T17:44:53.941Z",
       "messageText": "10 miles away? Really? I suppose, it _does_ sit above most of the surrounding terrain so there's nothing to absorb the sound\n<https://www.kare11.com/article/news/local/shakopee-city-council-considers-changes-noise-complaints-new-amphitheater/89-1640a40c-b6fd-4068-af82-419754ba760",
-      "meta": null
+      "meta": {
+        "title": "Shakopee city council considers changes after noise complaints at new amphitheater ",
+        "description": "Mayor Matt Lehman says he's fielded concerns from people in Eden Prairie and Bloomington.",
+        "favicon": "https://www.kare11.com/assets/favicons/KARE.png?ver=2.20261117.1",
+        "image": "https://media.kare11.com/assets/KARE/images/d4c27a60-e811-44b3-a52e-4d109f91c29b/20260901T012058/d4c27a60-e811-44b3-a52e-4d109f91c29b_1920x1080.jpg"
+      }
     },
     {
       "url": "https://runway.com/news/research/introducing-solaris?utm_source=tldrai",
@@ -10678,6 +10683,65 @@
         "favicon": "https://music.apple.com/assets/favicon/favicon-32.png",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/a9/0c/e8a90cc3-423b-b633-cd7e-53a243b317d6/artwork.jpg/1200x630wp-60.jpg"
       }
+    },
+    {
+      "url": "https://youtu.be/qOelXBLzQbI?is=gA7uAICoz20xaJhE",
+      "userId": "U04T8CDPR",
+      "userName": "jeffreyisham",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796173215.631579",
+      "collectedAt": "2026-12-02T08:36:41.041Z",
+      "messageText": "<https://youtu.be/qOelXBLzQbI?is=gA7uAICoz20xaJhE|https://youtu.be/qOelXBLzQbI?is=gA7uAICoz20xaJhE>  I'm kind of annoyed by the mythbusters guy, but this is super interesting. ",
+      "meta": null
+    },
+    {
+      "url": "https://www.dnr.state.mn.us/state-parks/parks-plate-contest-vote.html",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796157406.954069",
+      "collectedAt": "2026-12-02T08:36:41.041Z",
+      "messageText": "ooh, we’re getting new state parks plates next year <https://www.dnr.state.mn.us/state-parks/parks-plate-contest-vote.html|dnr.state.mn.us/state-parks/parks-plate-contest-vote.html>",
+      "meta": {
+        "title": "Vote Now! | 2026 State Park License Plate Design Contest",
+        "description": null,
+        "favicon": "https://www.dnr.state.mn.us/themes/mndnr/images/favicons/favicon.ico"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HFIQIpC5_wY",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1796146973.575959",
+      "collectedAt": "2026-12-02T08:36:41.223Z",
+      "messageText": "<https://www.youtube.com/watch?v=HFIQIpC5_wY>",
+      "meta": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XR0zx5NUu-I",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1796140290.884499",
+      "collectedAt": "2026-12-02T08:36:41.223Z",
+      "messageText": "<https://www.youtube.com/watch?v=XR0zx5NUu-I|youtube.com/watch?v=…>",
+      "meta": null
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1796159920.484679",
+      "collectedAt": "2026-12-02T08:36:41.817Z",
+      "messageText": "Amazon just launched an open model that is so big it likely won't run on your hardware.\n<https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb|https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb>",
+      "meta": null
     }
   ]
 }
