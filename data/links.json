@@ -10693,7 +10693,11 @@
       "timestamp": "1796173215.631579",
       "collectedAt": "2026-12-02T08:36:41.041Z",
       "messageText": "<https://youtu.be/qOelXBLzQbI?is=gA7uAICoz20xaJhE|https://youtu.be/qOelXBLzQbI?is=gA7uAICoz20xaJhE>  I'm kind of annoyed by the mythbusters guy, but this is super interesting. ",
-      "meta": null
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
+      }
     },
     {
       "url": "https://www.dnr.state.mn.us/state-parks/parks-plate-contest-vote.html",
@@ -10719,7 +10723,11 @@
       "timestamp": "1796146973.575959",
       "collectedAt": "2026-12-02T08:36:41.223Z",
       "messageText": "<https://www.youtube.com/watch?v=HFIQIpC5_wY>",
-      "meta": null
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
+      }
     },
     {
       "url": "https://www.youtube.com/watch?v=XR0zx5NUu-I",
@@ -10730,7 +10738,11 @@
       "timestamp": "1796140290.884499",
       "collectedAt": "2026-12-02T08:36:41.223Z",
       "messageText": "<https://www.youtube.com/watch?v=XR0zx5NUu-I|youtube.com/watch?v=…>",
-      "meta": null
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
+      }
     },
     {
       "url": "https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb",
@@ -10742,6 +10754,47 @@
       "collectedAt": "2026-12-02T08:36:41.817Z",
       "messageText": "Amazon just launched an open model that is so big it likely won't run on your hardware.\n<https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb|https://www.reddit.com/r/LocalLLM/s/kNdmLuNqAb>",
       "meta": null
+    },
+    {
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796242555.938059",
+      "collectedAt": "2026-12-03T11:07:41.710Z",
+      "messageText": "I can’t tell.  Is this bad?\n<https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/|nsa.gov/Press-Room/…/nsa-advises-immediate-transition-to-post-quantum-cryptogr",
+      "meta": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XRhgLOzvqP4",
+      "userId": "U1X3R3A9Z",
+      "userName": "martin",
+      "channelId": "C8H2GGT97",
+      "channelName": "gaming",
+      "timestamp": "1796250178.491029",
+      "collectedAt": "2026-12-03T11:07:42.628Z",
+      "messageText": "I still have very little interest in playing it myself, but it’s clear there is SO MUCH CONTENT in it. I have a soft spot for games inside of other games, and found this video fascinating: <https://www.youtube.com/watch?v=XRhgLOzvqP4|youtube.com/watch?v=XRhgLOzvqP4>",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
+      }
+    },
+    {
+      "url": "https://youtu.be/akWUXVBX8IE?si=pGPPfVziMhpGpJmo",
+      "userId": "UHV95CEHZ",
+      "userName": "chloe",
+      "channelId": "C8H2GGT97",
+      "channelName": "gaming",
+      "timestamp": "1796232345.567909",
+      "collectedAt": "2026-12-03T11:07:42.629Z",
+      "messageText": "<https://youtu.be/akWUXVBX8IE?si=pGPPfVziMhpGpJmo|youtu.be/akWUXVBX8IE?si=pGPPfVziMhpGpJmo> rockstar did such a good job making the in-game violence genuinely disturbing",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
+      }
     }
   ]
 }
