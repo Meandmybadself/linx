@@ -10795,6 +10795,44 @@
         "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "favicon": "https://www.youtube.com/s/desktop/9d7b913e/img/favicon_32x32.png"
       }
+    },
+    {
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796320820.091959",
+      "collectedAt": "2026-12-04T07:40:00.639Z",
+      "messageText": "<https://ruxytrace.com/research/thought-transfer/|ruxytrace.com/research/thought-transfer>",
+      "meta": {
+        "title": "Transferring human thoughts into Qwen — RuxyTrace",
+        "description": "Usually we only move internal signals between AI models. This time we trained a small adapter to map public brain recordings into Qwen, and it wrote back sentences a person only said in their head. It needs implanted electrodes and a willing speaker, so none of this works involuntarily.",
+        "favicon": "https://ruxytrace.com/favicon.ico",
+        "image": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg"
+      }
+    },
+    {
+      "url": "https://claude.ai/duet-invite/hw37vxXR6g?e=web_card",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1796319917.340299",
+      "collectedAt": "2026-12-04T07:40:03.307Z",
+      "messageText": "Claude Duet invite: <https://claude.ai/duet-invite/hw37vxXR6g?e=web_card|claude.ai/duet-invite/…?e=web_card>",
+      "meta": null
+    },
+    {
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026?st=oJXEGZ",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1796316563.777059",
+      "collectedAt": "2026-12-04T07:40:03.307Z",
+      "messageText": "Boy’s getting his ass-kicked: <https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026?st=oJXEGZ|wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026?st=oJXEGZ>",
+      "meta": null
     }
   ]
 }
