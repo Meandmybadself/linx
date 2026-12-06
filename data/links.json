@@ -10833,6 +10833,22 @@
       "collectedAt": "2026-12-04T07:40:03.307Z",
       "messageText": "Boy’s getting his ass-kicked: <https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026?st=oJXEGZ|wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026?st=oJXEGZ>",
       "meta": null
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1796514567.949429",
+      "collectedAt": "2026-12-06T06:53:32.286Z",
+      "messageText": "<https://openai.com/index/joint-statement-recent-advances-cryptography/|https://openai.com/index/joint-statement-recent-advances-cryptography/> ",
+      "meta": {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "favicon": "https://openai.com/favicon.svg",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
+      }
     }
   ]
 }
