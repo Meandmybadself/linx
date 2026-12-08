@@ -10864,6 +10864,37 @@
         "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "favicon": "https://www.youtube.com/s/desktop/f6267db2/img/favicon_32x32.png"
       }
+    },
+    {
+      "url": "https://letterboxd.com/journal/further-adventures/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1796707107.723589",
+      "collectedAt": "2026-12-08T07:28:46.972Z",
+      "messageText": "\n<https://letterboxd.com/journal/further-adventures/>",
+      "meta": {
+        "title": "Further Adventures • Journal • A Letterboxd Magazine",
+        "description": "Letterboxd is joining The New York Times Company as a new pillar in its suite of lifestyle products for curious people.",
+        "favicon": "https://s.ltrbxd.com/static/img/touch-icon-192x192-lO1g3Ot4.png",
+        "image": "https://a.ltrbxd.com/resized/sm/upload/lq/bp/qq/wj/further-adventures-1920%C3%971080-0-1280-0-720-crop-fill.png?k=1877e3bd03"
+      }
+    },
+    {
+      "url": "https://forest.meandmybadself.com/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C8H2GGT97",
+      "channelName": "gaming",
+      "timestamp": "1796680737.227469",
+      "collectedAt": "2026-12-08T07:28:47.298Z",
+      "messageText": "My son (and AI) made a pretty wild multiplayer game: <https://forest.meandmybadself.com/|forest.meandmybadself.com> - password 5556",
+      "meta": {
+        "title": "The Forest",
+        "description": null,
+        "favicon": "https://forest.meandmybadself.com/icon-192.png"
+      }
     }
   ]
 }
