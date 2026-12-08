@@ -10895,6 +10895,81 @@
         "description": null,
         "favicon": "https://forest.meandmybadself.com/icon-192.png"
       }
+    },
+    {
+      "url": "https://www.reddit.com/r/comicbooks/s/5eYzjuW8nj",
+      "userId": "U04T8CDPR",
+      "userName": "jeffreyisham",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796746357.494569",
+      "collectedAt": "2026-12-08T20:09:10.582Z",
+      "messageText": "Oh. He wrote a couple of the most pivotal works of fiction that have stuck with me through all eras of my life. I wouldn't consider him a hero, but this is a bummer. <https://www.reddit.com/r/comicbooks/s/5eYzjuW8nj|https://www.reddit.com/r/comicbooks/s/5eYzjuW8nj> Daredevil: Bor",
+      "meta": null
+    },
+    {
+      "url": "https://claude.ai/artifact/7LeXrJLEyS8SBWmA9gfh8T",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1796738843.316219",
+      "collectedAt": "2026-12-08T20:09:10.582Z",
+      "messageText": "<https://claude.ai/artifact/7LeXrJLEyS8SBWmA9gfh8T|claude.ai/artifact/…>",
+      "meta": {
+        "title": "Claude Artifact",
+        "description": "Try out Artifacts created by Claude users",
+        "favicon": "https://claude.ai/favicon.ico",
+        "image": "https://claude.ai/images/artifact-icons/cards/artifact.png"
+      }
+    },
+    {
+      "url": "https://open.spotify.com/track/5hfkmxZw91AozPpqAQX7fU?si=5d7df6c5fb5341f9",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1796749826.328749",
+      "collectedAt": "2026-12-08T20:09:10.905Z",
+      "messageText": "This is the most popular song on the album but the entire thing is pretty damn great. Lush electronica with some 90s throwback elements sprinkled in.\n\n<https://open.spotify.com/track/5hfkmxZw91AozPpqAQX7fU?si=5d7df6c5fb5341f9|open.spotify.com/track/…?si=…>",
+      "meta": {
+        "title": "I Want What I Want",
+        "description": "John Beltran, Placid Angles, Sophia Stel · Canada · Song · 2026",
+        "favicon": "https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png",
+        "image": "https://i.scdn.co/image/ab67616d0000b2739e1a13c83c4ebc9fc49094dd"
+      }
+    },
+    {
+      "url": "https://www.thecurrent.org/playlist/current-holiday",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1796736165.066819",
+      "collectedAt": "2026-12-08T20:09:10.905Z",
+      "messageText": "<https://www.thecurrent.org/playlist/current-holiday|thecurrent.org/playlist/current-holiday>",
+      "meta": {
+        "title": "Current Holiday Playlist",
+        "description": "On-Air Playlist for Current Holiday",
+        "favicon": "https://www.thecurrent.org/favicon.ico",
+        "image": "https://www.thecurrent.org/images/the-current-default-social-image.png"
+      }
+    },
+    {
+      "url": "http://x.com",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C8AN87HEY",
+      "channelName": "complaints",
+      "timestamp": "1796737655.862089",
+      "collectedAt": "2026-12-08T20:09:11.913Z",
+      "messageText": "In order to log into <http://x.com|x.com> now, you need to install their mobile app.\n(Disclaimer: I only have an <http://x.com|x.com> account to troll an old enemy with a burner account)",
+      "meta": {
+        "title": "X. It’s what’s happening",
+        "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+        "favicon": "https://abs.twimg.com/favicons/twitter.3.ico",
+        "image": "https://abs.twimg.com/x-web/assets/og/home-og.678c95b1ee0d.png"
+      }
     }
   ]
 }
