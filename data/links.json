@@ -10970,6 +10970,21 @@
         "favicon": "https://abs.twimg.com/favicons/twitter.3.ico",
         "image": "https://abs.twimg.com/x-web/assets/og/home-og.678c95b1ee0d.png"
       }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IHIu-4lTBfY",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1796844637.786039",
+      "collectedAt": "2026-12-09T20:22:43.327Z",
+      "messageText": "<https://www.youtube.com/watch?v=IHIu-4lTBfY|youtube.com/watch?v=IHIu-4lTBfY>",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/f20cf4c8/img/favicon_32x32.png"
+      }
     }
   ]
 }
