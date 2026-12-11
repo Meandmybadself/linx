@@ -11079,6 +11079,37 @@
         "favicon": "https://randsinrepose.com/nitropack_static/pYcrXSmzMTYaBCajyDlByLkiWOiRWpVF/assets/images/optimized/rev-630ee88/randsinrepose.com/wp-content/uploads/2025/08/cropped-rands-favicon-1-32x32.png",
         "image": "https://randsinrepose.com/wp-content/uploads/2026/12/badge-commandments.png"
       }
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0D98V3G34?smid=ATVPDKIKX0DER&amp;ref_=chk_typ_imgToDp&amp;th=1",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01C8NJ9BEY",
+      "channelName": "shopping-sickness",
+      "timestamp": "1796996516.731459",
+      "collectedAt": "2026-12-11T20:36:55.013Z",
+      "messageText": "<https://www.amazon.com/dp/B0D98V3G34?smid=ATVPDKIKX0DER&amp;ref_=chk_typ_imgToDp&amp;th=1|amazon.com/dp/…?smid=ATVPDKIKX0DER&amp;ref_=chk_typ_imgToDp&amp;…>",
+      "meta": {
+        "title": "Amazon.com: Chia Pet The Simpsons Homer Terracotta Planter with Seed Pack | Easy indoor growing activity with fast-sprouting seeds; reusable pottery makes a fun birthday, holiday or office gift : Patio, Lawn & Garden",
+        "description": "Amazon.com: Chia Pet The Simpsons Homer Terracotta Planter with Seed Pack | Easy indoor growing activity with fast-sprouting seeds; reusable pottery makes a fun birthday, holiday or office gift : Patio, Lawn & Garden",
+        "favicon": "https://www.amazon.com/favicon.ico"
+      }
+    },
+    {
+      "url": "https://www.ff.bio/ui/evangelion",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C0341EMFK97",
+      "channelName": "art-n-design",
+      "timestamp": "1796996237.020699",
+      "collectedAt": "2026-12-11T20:36:55.134Z",
+      "messageText": "YO. <https://www.ff.bio/ui/evangelion|ff.bio/ui/evangelion>",
+      "meta": {
+        "title": "Evangelion UI: React components for alarms, telemetry and control rooms",
+        "description": "EVA-UI is a set of 42 accessible React components inspired by Neon Genesis Evangelion: 3D topographic map, connectors, hex fields, countdowns, system maps, charts and alarms, in Original, Modern and Mono themes.",
+        "favicon": "https://www.ff.bio/favicon.ico?favicon.1-s-m3_j7s6ds.ico?dpl=dpl_26oVfDZccnU7Ad8gL2pbQ9P5jYaW",
+        "image": "https://www.ff.bio/eva-ui/og/home.jpg"
+      }
     }
   ]
 }
