@@ -11110,6 +11110,38 @@
         "favicon": "https://www.ff.bio/favicon.ico?favicon.1-s-m3_j7s6ds.ico?dpl=dpl_26oVfDZccnU7Ad8gL2pbQ9P5jYaW",
         "image": "https://www.ff.bio/eva-ui/og/home.jpg"
       }
+    },
+    {
+      "url": "https://us.novationmusic.com/products/launchkey-mini-25",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01C8NJ9BEY",
+      "channelName": "shopping-sickness",
+      "timestamp": "1797035241.485569",
+      "collectedAt": "2026-12-12T10:54:39.897Z",
+      "messageText": "Bought those &amp; <https://us.novationmusic.com/products/launchkey-mini-25|us.novationmusic.com/products/launchkey-mini-25> for myself for Christmas.",
+      "meta": {
+        "title": "Launchkey Mini 25",
+        "description": "Launchkey Mini 25 MK4 is a compact and powerful 25-mini key DAW controller equipped with a suite of onboard creation tools.",
+        "favicon": "https://cdn11.bigcommerce.com/s-itgb7ssiy1/product_images/novation-favicon.png?t=1686318824",
+        "image": "https://cdn11.bigcommerce.com/s-itgb7ssiy1/products/285/images/829/LKM25-MKIV-Straight-Top-2400-2400__84045.1727450226.386.513.png?c=1"
+      }
+    },
+    {
+      "url": "https://omnifixo.com/en-us",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01C8NJ9BEY",
+      "channelName": "shopping-sickness",
+      "timestamp": "1797034937.324779",
+      "collectedAt": "2026-12-12T10:54:39.897Z",
+      "messageText": "<https://omnifixo.com/en-us|omnifixo.com/en-us>",
+      "meta": {
+        "title": "Omnifixo - Makers Third Hand",
+        "description": "third hand, soldering, helping hand, makers third hand, solder iron, model making, magnetic joint, parallel jaws, makers third hand, soldering iron, stability, flexibility, precision, made in sweden, magnetic feet, arduino, PCB, electronics, maker",
+        "favicon": "https://omnifixo.com//omnifixo.com/cdn/shop/files/LOGO_No_Frame_3x_54a1c59d-4657-4115-aafc-3de8afe0d1ca.png?crop=center&height=32&v=1647104642&width=32",
+        "image": "http://omnifixo.com/cdn/shop/files/Omnifixo_Black.png?v=1663312241"
+      }
     }
   ]
 }
