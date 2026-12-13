@@ -11142,6 +11142,33 @@
         "favicon": "https://omnifixo.com//omnifixo.com/cdn/shop/files/LOGO_No_Frame_3x_54a1c59d-4657-4115-aafc-3de8afe0d1ca.png?crop=center&height=32&v=1647104642&width=32",
         "image": "http://omnifixo.com/cdn/shop/files/Omnifixo_Black.png?v=1663312241"
       }
+    },
+    {
+      "url": "https://www.reddit.com/r/interestingasfuck/s/R4CokkQAyg",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1797114128.797079",
+      "collectedAt": "2026-12-13T02:38:30.278Z",
+      "messageText": "<https://www.reddit.com/r/interestingasfuck/s/R4CokkQAyg|https://www.reddit.com/r/interestingasfuck/s/R4CokkQAyg> ",
+      "meta": null
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01C8NJ9BEY",
+      "channelName": "shopping-sickness",
+      "timestamp": "1797101092.671559",
+      "collectedAt": "2026-12-13T02:38:30.989Z",
+      "messageText": "<https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review|theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review>",
+      "meta": {
+        "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+        "description": "Teenage Engineering’s KO-Amp 35 is fun and quirky, but limited.",
+        "favicon": "https://www.theverge.com/static-assets/icons/favicon-32x32.png",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200"
+      }
     }
   ]
 }
