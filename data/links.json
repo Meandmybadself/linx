@@ -11169,6 +11169,36 @@
         "favicon": "https://www.theverge.com/static-assets/icons/favicon-32x32.png",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200"
       }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tk-83o9gQik&amp;t=2221s",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1797179878.836899",
+      "collectedAt": "2026-12-13T17:15:41.568Z",
+      "messageText": "This is a wonderful discussion: <https://www.youtube.com/watch?v=tk-83o9gQik&amp;t=2221s|youtube.com/watch?v=…&amp;t=2221s>",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/a7eea984/img/favicon_32x32.png"
+      }
+    },
+    {
+      "url": "https://a.co/d/0i5kKDFE",
+      "userId": "U04T8CDPR",
+      "userName": "jeffreyisham",
+      "channelId": "C01C8NJ9BEY",
+      "channelName": "shopping-sickness",
+      "timestamp": "1797176653.031589",
+      "collectedAt": "2026-12-13T17:15:42.830Z",
+      "messageText": "Ended up ordering these + a subwoofer. <https://a.co/d/0i5kKDFE|https://a.co/d/0i5kKDFE> ",
+      "meta": {
+        "title": "Amazon.com: Kanto REN 200W Powered Speaker System with HDMI ARC Input for TV & Home Theater | USB-C and Bluetooth 5.3 | High/Low Pass Filter | Pair | Matte Black : Electronics",
+        "description": "Buy Kanto REN 200W Powered Speaker System with HDMI ARC Input for TV & Home Theater | USB-C and Bluetooth 5.3 | High/Low Pass Filter | Pair | Matte Black: Bookshelf Speakers - Amazon.com ✓ FREE DELIVERY possible on eligible purchases",
+        "favicon": "https://a.co/favicon.ico"
+      }
     }
   ]
 }
