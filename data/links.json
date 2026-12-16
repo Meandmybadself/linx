@@ -11253,6 +11253,69 @@
       "collectedAt": "2026-12-16T00:58:06.348Z",
       "messageText": "<https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice|nytimes.com/live/…/alex-pretti-minnesota-ice>\nTime to find out, bitch.",
       "meta": null
+    },
+    {
+      "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1797432472.358829",
+      "collectedAt": "2026-12-16T21:35:59.699Z",
+      "messageText": "<https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/|stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services>",
+      "meta": {
+        "title": "Cyberattacks hit more states, disrupting key services • Stateline",
+        "description": "Artificial intelligence cyberattacks targeting state systems have disrupted a slew of core services nationwide, ranging from health insurance marketplaces to unemployment portals to payroll and budgeting systems. ",
+        "favicon": "https://stateline.org/wp-content/uploads/2023/04/cropped-Stateline-graphic-site-32x32.png",
+        "image": "https://stateline.org/wp-content/uploads/2026/12/DSC02175-2048x1365-1.jpeg"
+      }
+    },
+    {
+      "url": "https://variety.com/2026/film/news/alamo-drafthouse-30th-anniversary-retro-ticket-pricing-1236976084/",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1797455983.278999",
+      "collectedAt": "2026-12-16T21:36:00.253Z",
+      "messageText": "damn. the <https://variety.com/2026/film/news/alamo-drafthouse-30th-anniversary-retro-ticket-pricing-1236976084/|article I read> also had _Event Horizon_ starting on Jan 27, but the official site doesn’t have that.",
+      "meta": {
+        "title": "Alamo Drafthouse Celebrates 30th Anniversary With 1997 Ticket Prices, Retrospective Screenings (EXCLUSIVE)",
+        "description": "Alamo Drafthouse is turning 30, and the cinema chain is launching a yearlong celebration with retro ticket prices and retrospective screenings.",
+        "favicon": "https://variety.com/wp-content/themes/pmc-variety-2020/assets/app/icons/favicon.png",
+        "image": "https://variety.com/wp-content/uploads/2024/06/alamo-drafthouse.jpg?crop=0px%2C29px%2C1000px%2C562px&resize=1000%2C563"
+      }
+    },
+    {
+      "url": "https://drafthouse.com/alamo30",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C090PV8UA",
+      "channelName": "media",
+      "timestamp": "1797455872.963899",
+      "collectedAt": "2026-12-16T21:36:00.253Z",
+      "messageText": "&gt; The year it all began saw historic box office spectacle reign alongside one of the key years in the independent film movement. We’re reliving 1997 all year long with throwback $3.50 ticket prices.\n<https://drafthouse.com/alamo30|drafthouse.com/alamo30>",
+      "meta": {
+        "title": "Alamo Drafthouse Cinema",
+        "description": "Alamo Drafthouse Cinema — food and drinks, reserved seating, and the best movies. Find showtimes and buy tickets.",
+        "favicon": "https://sspa.prod.aws.drafthouse.com/releases/53a4621d9cf4/favicon.png"
+      }
+    },
+    {
+      "url": "https://wes-anderson-color-palette.vercel.app/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C0341EMFK97",
+      "channelName": "art-n-design",
+      "timestamp": "1797439621.950259",
+      "collectedAt": "2026-12-16T21:36:02.185Z",
+      "messageText": "<https://wes-anderson-color-palette.vercel.app/|wes-anderson-color-palette.vercel.app>",
+      "meta": {
+        "title": "Make My Wes Anderson Color Palette",
+        "description": "Pick a color and generate fifteen cinematic, Wes Anderson–inspired palettes. Every hex is one click to copy.",
+        "favicon": "https://wes-anderson-color-palette.vercel.app/favicon.ico",
+        "image": "https://wes-anderson-color-palette.vercel.app/share.png"
+      }
     }
   ]
 }
