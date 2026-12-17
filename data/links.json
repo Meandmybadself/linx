@@ -11373,7 +11373,28 @@
       "timestamp": "1797511230.703409",
       "collectedAt": "2026-12-17T16:22:10.063Z",
       "messageText": "<https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling|simonlermen.substack.com/p/ai-agents-enable-mass-profiling>\n*huh*",
-      "meta": null
+      "meta": {
+        "title": "AI Agents Enable Mass Profiling",
+        "description": "Our new research finds that AI agents can match professional private investigators at a fraction of the cost.",
+        "favicon": "https://substackcdn.com/icons/substack/icon.svg",
+        "image": "https://substackcdn.com/image/fetch/$s_!43TK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9666bb8f-0d12-400d-a349-e811c9a18aab_2400x1260.png"
+      }
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1797540562.531139",
+      "collectedAt": "2026-12-17T21:00:55.335Z",
+      "messageText": "<https://www.anthropic.com/conjectures|https://www.anthropic.com/conjectures> ",
+      "meta": {
+        "title": "Introducing Claude Conjectures",
+        "description": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+        "favicon": "https://www.anthropic.com/images/icons/favicon-32x32.png",
+        "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+      }
     }
   ]
 }
