@@ -11347,6 +11347,33 @@
         "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "favicon": "https://www.youtube.com/s/desktop/f89a5dbe/img/favicon_32x32.png"
       }
+    },
+    {
+      "url": "https://xkcd.com/3338/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1797515014.488549",
+      "collectedAt": "2026-12-17T16:22:07.501Z",
+      "messageText": "<https://xkcd.com/3338/|xkcd.com/3338>",
+      "meta": {
+        "title": "Internet Friends",
+        "description": null,
+        "favicon": "https://xkcd.com/s/919f27.ico",
+        "image": "https://imgs.xkcd.com/internet_friends_crop.png"
+      }
+    },
+    {
+      "url": "https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling",
+      "userId": "U01JE9346SW",
+      "userName": "superluc",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1797511230.703409",
+      "collectedAt": "2026-12-17T16:22:10.063Z",
+      "messageText": "<https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling|simonlermen.substack.com/p/ai-agents-enable-mass-profiling>\n*huh*",
+      "meta": null
     }
   ]
 }
