@@ -11395,6 +11395,22 @@
         "favicon": "https://www.anthropic.com/images/icons/favicon-32x32.png",
         "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
       }
+    },
+    {
+      "url": "https://jobs.bostonscientific.com/job/Marlborough-Senior-AI-Solution-Architect-MA-01752/1417644200/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C2ECLKBT2",
+      "channelName": "jorbs",
+      "timestamp": "1797601106.920169",
+      "collectedAt": "2026-12-18T14:50:41.711Z",
+      "messageText": "This looks like a fun job w/ <@UBPN9M524>: <https://jobs.bostonscientific.com/job/Marlborough-Senior-AI-Solution-Architect-MA-01752/1417644200/|jobs.bostonscientific.com/job/Marlborough-…/1417644200>",
+      "meta": {
+        "title": "Senior AI Solution Architect",
+        "description": "Senior AI Solution Architect",
+        "favicon": "https://jobs.bostonscientific.com/favicon.ico",
+        "image": "https://rmkcdn.successfactors.com/428db3e2/224c42eb-d46a-4ea6-81f4-5.jpg"
+      }
     }
   ]
 }
