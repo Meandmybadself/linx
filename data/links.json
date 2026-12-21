@@ -11501,6 +11501,22 @@
         "description": null,
         "favicon": "https://overcast.fm/favicon.ico"
       }
+    },
+    {
+      "url": "http://spelunkr.tv",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C0750GGRY",
+      "channelName": "ideas",
+      "timestamp": "1797880106.904669",
+      "collectedAt": "2026-12-21T21:34:32.224Z",
+      "messageText": "someone posted <http://spelunkr.tv|spelunkr.tv> a while back in <#C090PV8UA> i think.. i feel like this format would be good for something like that too, where you have different “channels” showing things in a time-based format,  so it narrows down your choices. and then if they ",
+      "meta": {
+        "title": "SPELUNKR — Cable TV, but weirder",
+        "description": "24/7 synchronized channels of forgotten Internet Archive video. Like cable TV, but weirder.",
+        "favicon": "http://spelunkr.tv/brand/pixel/weatherstar/spelunkr.svg",
+        "image": "https://spelunkr.tv/og-image.png"
+      }
     }
   ]
 }
