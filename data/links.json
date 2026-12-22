@@ -11544,6 +11544,21 @@
       "collectedAt": "2026-12-22T03:10:04.008Z",
       "messageText": "apparently we’ve moved on from using bleach for COVID to using bleach for cancer. <https://www.reddit.com/r/technology/comments/1yqfyb5/rfk_jrs_fda_approves_trial_to_inject_cancer/|reddit.com/r/technology/…/rfk_jrs_fda_approves_trial_to_inject_cancer>",
       "meta": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bRHFVadxCAA&amp;t=1s",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C8H2GGT97",
+      "channelName": "gaming",
+      "timestamp": "1797965438.704019",
+      "collectedAt": "2026-12-22T18:59:51.481Z",
+      "messageText": "<https://www.youtube.com/watch?v=bRHFVadxCAA&amp;t=1s|youtube.com/watch?v=bRHFVadxCAA&amp;t=1s>",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/17af9725/img/favicon_32x32.png"
+      }
     }
   ]
 }
