@@ -11606,6 +11606,47 @@
         "favicon": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
         "image": "https://scontent-hkg4-1.cdninstagram.com/v/t51.82787-15/966321288_18660901375060963_2237826791353636311_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5Yp_TEopwdgQ7kNvwFQfPJL&_nc_oc=AdoMjUfwY9EHeWm4wN2RpRr9LW_wuoeK-DxAdJZr0l6IQb4UvBjCmmXn9_Zr8d3beLY&_nc_zt=23&_nc_ht=scontent-hkg4-1.cdninstagram.com&_nc_gid=6T4eQvLG69tNmx2Xt2YP5A&_nc_ss=7c789&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVPKIaU--9W0iTGKI7hgyUhnvAMNEAVtL1Kf3c2BDcl8A&oe=6B34DF1D"
       }
+    },
+    {
+      "url": "https://minnecrapolis.slack.com/archives/C8H2GGT97/p1798247722912609",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798247732.585739",
+      "collectedAt": "2026-12-26T02:50:05.419Z",
+      "messageText": "<https://minnecrapolis.slack.com/archives/C8H2GGT97/p1798247722912609|https://minnecrapolis.slack.com/archives/C8H2GGT97/p1798247722912609>",
+      "meta": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=69C6RjnvSuA",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1798240416.904549",
+      "collectedAt": "2026-12-26T02:50:05.607Z",
+      "messageText": "<https://www.youtube.com/watch?v=69C6RjnvSuA|youtube.com/watch?v=…>",
+      "meta": {
+        "title": "- YouTube",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "favicon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_32x32.png"
+      }
+    },
+    {
+      "url": "https://minneswapolis.meandmybadself.com/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C8H2GGT97",
+      "channelName": "gaming",
+      "timestamp": "1798247722.912609",
+      "collectedAt": "2026-12-26T02:50:06.266Z",
+      "messageText": "If you have physical copies of video games, make them available for lending amongst the group here: <https://minneswapolis.meandmybadself.com/|minneswapolis.meandmybadself.com>",
+      "meta": {
+        "title": "Sign in · Minneswapolis",
+        "description": null,
+        "favicon": "https://minneswapolis.meandmybadself.com/favicon.ico"
+      }
     }
   ]
 }
