@@ -11647,6 +11647,22 @@
         "description": null,
         "favicon": "https://minneswapolis.meandmybadself.com/favicon.ico"
       }
+    },
+    {
+      "url": "https://sakpaseg.github.io/cyber-rage/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798382365.889079",
+      "collectedAt": "2026-12-27T19:30:55.230Z",
+      "messageText": "<https://sakpaseg.github.io/cyber-rage/|sakpaseg.github.io/cyber-rage>",
+      "meta": {
+        "title": "Cyber Rage",
+        "description": "A rage room full of Teslas. Pick a car, pick a tool, take it apart.",
+        "favicon": "https://sakpaseg.github.io/data:image/svg+xml,%3Csvg xmlns=",
+        "image": "https://sakpaseg.github.io/cyber-rage/preview.png"
+      }
     }
   ]
 }
