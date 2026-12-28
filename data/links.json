@@ -11663,6 +11663,32 @@
         "favicon": "https://sakpaseg.github.io/data:image/svg+xml,%3Csvg xmlns=",
         "image": "https://sakpaseg.github.io/cyber-rage/preview.png"
       }
+    },
+    {
+      "url": "https://jahnkoutrios.ch/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio#plotter",
+      "userId": "U0544NBCK",
+      "userName": "dennis.lahay",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798432477.043479",
+      "collectedAt": "2026-12-28T05:42:26.355Z",
+      "messageText": "<https://jahnkoutrios.ch/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio#plotter|https://jahnkoutrios.ch>/",
+      "meta": null
+    },
+    {
+      "url": "https://www.thekyotoconnection.com/radio/",
+      "userId": "U04T8CDPR",
+      "userName": "jeffreyisham",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1798427214.486959",
+      "collectedAt": "2026-12-28T05:42:26.456Z",
+      "messageText": "<https://www.thekyotoconnection.com/radio/|https://www.thekyotoconnection.com/radio/> ",
+      "meta": {
+        "title": "One moment, please...",
+        "description": null,
+        "favicon": "https://www.thekyotoconnection.com/data:,"
+      }
     }
   ]
 }
