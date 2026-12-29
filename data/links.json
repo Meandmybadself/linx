@@ -11725,6 +11725,22 @@
         "favicon": "https://www.cnn.com/media/sites/cnn/favicon.ico",
         "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26362456620125.jpg?c=16x9&q=w_800,c_fill"
       }
+    },
+    {
+      "url": "https://robot.autonomous.ai/",
+      "userId": "U066SSPD1",
+      "userName": "msonnicksen",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1798484832.285979",
+      "collectedAt": "2026-12-29T00:52:56.326Z",
+      "messageText": "<https://robot.autonomous.ai/|robot.autonomous.ai>",
+      "meta": {
+        "title": "Lamp Playground · Build cool stuff with a robot lamp",
+        "description": "Tell an AI agent how Lamp should act and get a score from 0 to 100. The Lamp Hackathon runs Dec 26 to Jan 10. Win a Lamp Pro. No Lamp needed.",
+        "favicon": "https://robot.autonomous.ai/favicon.svg",
+        "image": "https://robot.autonomous.ai/og.jpg?v=hackathon"
+      }
     }
   ]
 }
