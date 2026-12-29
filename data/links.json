@@ -11741,6 +11741,44 @@
         "favicon": "https://robot.autonomous.ai/favicon.svg",
         "image": "https://robot.autonomous.ai/og.jpg?v=hackathon"
       }
+    },
+    {
+      "url": "https://letscatch.com/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798580552.686389",
+      "collectedAt": "2026-12-29T22:38:02.881Z",
+      "messageText": "AIM status messages for the phone.\n<https://letscatch.com/|letscatch.com>",
+      "meta": {
+        "title": "Catch — The Smarter Phone App. Talk When You’re Both Free.",
+        "description": "Catch takes the guesswork out of calling so you can talk to the people you want to talk to, when you’re both free. In beta on iPhone and Android.",
+        "favicon": "https://letscatch.com/favicon.ico",
+        "image": "https://letscatch.com/brand/share-og.jpg"
+      }
+    },
+    {
+      "url": "https://www.reddit.com/r/minnesota/comments/1ywmqg9/damn_yall_got_a_baddie/",
+      "userId": "U364TS2VB",
+      "userName": "mikedrook",
+      "channelId": "C9MJT3MNJ",
+      "channelName": "politics",
+      "timestamp": "1798574394.167769",
+      "collectedAt": "2026-12-29T22:38:03.419Z",
+      "messageText": "Peggy’s committee assignments\n\n<https://www.reddit.com/r/minnesota/comments/1ywmqg9/damn_yall_got_a_baddie/|reddit.com/r/minnesota/…/damn_yall_got_a_baddie>",
+      "meta": null
+    },
+    {
+      "url": "https://claude.ai/referral/G1HkIzWNYw?s=claude_ai",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C0AL42U82CC",
+      "channelName": "claude",
+      "timestamp": "1798580517.300429",
+      "collectedAt": "2026-12-29T22:38:03.809Z",
+      "messageText": "<https://claude.ai/referral/G1HkIzWNYw?s=claude_ai|claude.ai/referral/G1HkIzWNYw?s=claude_ai>",
+      "meta": null
     }
   ]
 }
