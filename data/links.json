@@ -11779,6 +11779,22 @@
       "collectedAt": "2026-12-29T22:38:03.809Z",
       "messageText": "<https://claude.ai/referral/G1HkIzWNYw?s=claude_ai|claude.ai/referral/G1HkIzWNYw?s=claude_ai>",
       "meta": null
+    },
+    {
+      "url": "https://benwaldencab.in/#aurora",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798599389.804589",
+      "collectedAt": "2026-12-30T03:20:59.234Z",
+      "messageText": "<https://benwaldencab.in/#aurora|benwaldencab.in/#…>\nAdded Northern Lights forecasts.",
+      "meta": {
+        "title": "Benwalden - Cabin on the Gunflint Trail",
+        "description": "A serene cabin retreat established in 2025, nestled along the scenic Gunflint Trail in Minnesota",
+        "favicon": "https://benwaldencab.in/bg.webp",
+        "image": "https://benwaldencab.in/bg.webp"
+      }
     }
   ]
 }
