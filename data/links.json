@@ -11795,6 +11795,54 @@
         "favicon": "https://benwaldencab.in/bg.webp",
         "image": "https://benwaldencab.in/bg.webp"
       }
+    },
+    {
+      "url": "https://lab.edizegemercan.com/play/nobody/?lang=en",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C03AQGA2F",
+      "channelName": "general",
+      "timestamp": "1798736895.940349",
+      "collectedAt": "2026-12-31T22:32:28.506Z",
+      "messageText": "<https://lab.edizegemercan.com/play/nobody/?lang=en|lab.edizegemercan.com/play/nobody?lang=en>\nWe’ve come a long way since those shitty Flash avatars.",
+      "meta": {
+        "title": "Nobody",
+        "description": "He doesn",
+        "favicon": "https://lab.edizegemercan.com/data:image/svg+xml,%3Csvg xmlns=",
+        "image": "https://lab.edizegemercan.com/media/nobody/og.jpg"
+      }
+    },
+    {
+      "url": "https://voicebox.sh/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1798734520.010349",
+      "collectedAt": "2026-12-31T22:32:31.037Z",
+      "messageText": "<https://voicebox.sh/|voicebox.sh>",
+      "meta": {
+        "title": "Voicebox",
+        "description": "Open source voice cloning. Local-first. Free forever.",
+        "favicon": "https://voicebox.sh/favicon.png",
+        "image": "https://voicebox.sh/og.webp"
+      }
+    },
+    {
+      "url": "https://boraiks.github.io/illustrate/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C01711BNPRD",
+      "channelName": "ai",
+      "timestamp": "1798734506.930389",
+      "collectedAt": "2026-12-31T22:32:31.037Z",
+      "messageText": "<https://boraiks.github.io/illustrate/|boraiks.github.io/illustrate>",
+      "meta": {
+        "title": "illustrate",
+        "description": "Pages that explain how machines and organs of the body work, each with a drawing you can play, cut open and turn round.",
+        "favicon": "https://boraiks.github.io/docs/media/icon.svg",
+        "image": "https://boraiks.github.io/illustrate/docs/media/preview.png"
+      }
     }
   ]
 }
