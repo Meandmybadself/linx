@@ -11843,6 +11843,22 @@
         "favicon": "https://boraiks.github.io/docs/media/icon.svg",
         "image": "https://boraiks.github.io/illustrate/docs/media/preview.png"
       }
+    },
+    {
+      "url": "https://www.thecurrent.org/",
+      "userId": "U03AQGA1Z",
+      "userName": "meandmybadself",
+      "channelId": "C07C8JRHS",
+      "channelName": "music",
+      "timestamp": "1798769354.560689",
+      "collectedAt": "2027-01-01T03:39:09.156Z",
+      "messageText": "listening to <https://www.thecurrent.org/|the top 89 songs of the year on The Current> & it dawned on me what HAS to be song number 1.",
+      "meta": {
+        "title": "The Current | Great Music Lives Here",
+        "description": "The Current, from Minnesota Public Radio, Great Music Lives Here",
+        "favicon": "https://www.thecurrent.org/favicon.ico",
+        "image": "https://www.thecurrent.org/images/the-current-default-social-image.png"
+      }
     }
   ]
 }
